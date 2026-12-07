@@ -24,3 +24,4 @@ python -m unittest discover -s tests -v
 ## Continuous integration
 
 GitHub Actions runs the test suite and checks Python syntax on pushes and pull requests to `main`.
+<!-- updated via Termux -->
